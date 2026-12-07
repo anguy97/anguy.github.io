@@ -5,3 +5,4 @@ baseurl: ""
 markdown: kramdown
 permalink: pretty
 plugins: []
+theme: jekyll-theme-minimal
