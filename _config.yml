@@ -1,8 +1,10 @@
+
 title: "Natalie | Emcee"
 description: "Live event hosting, thoughtful moments, and unforgettable energy."
-url: ""
-baseurl: ""
+
+url: "https://anguy97.github.io"
+baseurl: "/natling"
+
 markdown: kramdown
 permalink: pretty
 plugins: []
-theme: jekyll-theme-minimal
